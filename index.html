@@ -239,9 +239,15 @@ u{text-decoration-thickness:1px;text-underline-offset:.18em}
 .band .band-small{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:var(--body);line-height:1.6;margin-top:1.1rem}
 .band .band-cta{margin-top:2rem}
 .band .micro{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(1rem,1.5vw,1.15rem);line-height:1.4;margin-top:1.3rem}
+.promo{background:var(--bright);color:#1a1714;text-align:center;font-weight:600;font-size:clamp(.95rem,1.4vw,1.1rem);line-height:1.45;padding:.75rem 1.2rem}
+.promo b{font-weight:800;letter-spacing:.04em}
+.offer .promo-note{margin-top:.6rem;color:var(--bright);font-weight:600}
+.promo-off .promo,.promo-off .promo-note{display:none}
 </style>
 </head>
 <body>
+<script>if(Date.now()>=Date.parse('2026-11-29T17:00:00Z'))document.documentElement.classList.add('promo-off')</script>
+<div class="promo">🧡 Thanksgiving gift: use code <b>GRATEFUL</b> at checkout for $37 (instead of $47). Until Sunday, 6 pm CET.</div>
 
 <!-- HERO -->
 <section class="photo hero" id="top">
@@ -396,6 +402,7 @@ u{text-decoration-thickness:1px;text-underline-offset:.18em}
       <p class="access">Instant access in your podcast app of choice</p>
       <a href="https://www.kasiarutkowiak.com/visibility-switch" class="cta">Yes, switch me on!</a>
       <p class="price"><b>$47</b>one-time payment</p>
+      <p class="promo-note">🧡 Use code <b>GRATEFUL</b> for $37, until Sunday 6 pm CET</p>
     </div>
   </div>
 </section>
